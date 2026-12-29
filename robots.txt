@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://boltzretrodevice.onrender.com/sitemap.xml
